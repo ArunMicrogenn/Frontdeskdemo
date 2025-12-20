@@ -18,7 +18,7 @@ $this->pfrm->FrmHead1('Master / DayBook',$F_Class."/".$F_Ctrl,$F_Class."/".$F_Ct
     <input type="hidden" name="idv" value="<?php echo @$Accid ?>" >
       <table class="FrmTable T-4" >
         <tr>
-          <td align="right" class="F_val">Acc.</td>
+          <td align="right" class="F_val">Acc.name</td>
           <td align="left"><input type="text" placeholder="" id="ledgername" name="ledgername" value="<?php echo @$Accname?>" class="scs-ctrl" />
             <div class="ledgername" ></div>
           </td>
